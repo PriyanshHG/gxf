@@ -1,40 +1,27 @@
-import './About.css';
+import { about } from '../data/site';
+import GrowthVector from './GrowthVector';
 
 export default function About() {
   return (
-    <section className="about section" id="about">
-      <div className="container about__inner">
-        <div className="about__left">
-          <div className="kicker">About Us</div>
-          <h2 className="about__heading">
-            A Business Development &amp; Execution Partner.
-          </h2>
+    <section className="section white" id="about">
+      <div className="section-inner">
+        <div className="about-intro">
+          <h2 className="about-intro__heading">{about.intro.heading}</h2>
+          <div className="about-intro__text">{about.intro.paragraphs.map((paragraph) => <p className="muted" key={paragraph}>{paragraph}</p>)}</div>
         </div>
-
-        <div className="about__right">
-          <p className="about__body">
-            Growth X Factor works with solo founders, startups, small businesses and
-            growing companies that need reliable support to execute their business
-            requirements.
-          </p>
-          <p className="about__body">
-            Our focus is to bring different business development and execution services
-            together under one roof — so you don't need to coordinate across multiple
-            providers for every task.
-          </p>
-          <p className="about__body">
-            Whether you need help finding customers, managing calling operations,
-            understanding your market or validating a new idea, we aim to provide the
-            right execution support for your requirements.
-          </p>
-
-          <div className="about__approach">
-            <span className="about__approach-label">Our Approach</span>
-            <p className="about__approach-text">
-              Understand the requirement. Take responsibility. Focus on delivery.
-            </p>
+        <div className="about-split">
+          <div className="about-copy">
+            <p className="kicker">{about.kicker}</p>
+            <h2 className="about-heading">{about.heading}</h2>
+            <p className="about-lead">{about.lead}</p>
+            {about.paragraphs.map((paragraph) => <p className="muted about-para" key={paragraph}>{paragraph}</p>)}
+          </div>
+          <div className="about-approach">
+            <h3 className="about-approach__heading">{about.approachHeading}</h3>
+            <ol className="about-approach__list">{about.approach.map((step) => <li className="about-step" key={step.number}><span className="about-step__num">{step.number}</span><div><strong className="about-step__title">{step.title}</strong><p className="about-step__text muted">{step.text}</p></div></li>)}</ol>
           </div>
         </div>
+        <GrowthVector className="about-vector"/>
       </div>
     </section>
   );
