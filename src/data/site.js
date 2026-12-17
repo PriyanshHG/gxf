@@ -1,7 +1,8 @@
 export const contact = {
-  email: 'hello@growthxfactor.com',
-  linkedin: 'https://www.linkedin.com/company/growth-x-factor',
-  whatsapp: 'https://wa.me/919999999999',
+  email: 'Gaurav@gxf.co.in',
+  linkedin: 'https://www.linkedin.com/company/growthxfactor',
+  whatsapp: 'https://wa.me/916202372739',
+  whatsappDisplay: '+91 62023 72739',
 };
 
 export const navigation = [
