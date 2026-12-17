@@ -1,5 +1,5 @@
 export const contact = {
-  email: 'Gaurav@gxf.co.in',
+  email: 'Gtgauravkr@gmail.com',
   linkedin: 'https://www.linkedin.com/company/growthxfactor',
   whatsapp: 'https://wa.me/916202372739',
   whatsappDisplay: '+91 62023 72739',
@@ -130,7 +130,7 @@ export const faq = {
     { q: 'Do you provide services in India?', a: 'Yes. We also support India-focused projects, including market testing, on-ground execution and business expansion activities.' },
     { q: 'Do you work with startups and established companies?', a: 'Yes. We work with startups, SMEs and established businesses depending on their requirements.' },
     { q: 'How can I start working with Growth X Factor?', a: 'You can contact us through our website and share your business requirements. Our team will review your enquiry and discuss the next steps.' },
-    { q: 'Do you have fixed service packages?', a: 'Our engagement scope depends on the project requirements. Commercial proposals are shared after understanding the scope of work.' },
+    { q: 'Do you have fixed service packages?', a: 'We have paid plans and commission-based options, with separate brochures for India and international clients. Final scope and commercial terms are agreed after understanding your requirements.' },
   ],
 };
 
@@ -147,6 +147,17 @@ export const enquiry = {
     mailSubject: 'Project enquiry — Growth X Factor',
   },
 };
+
+export const brochureGuides = [
+  { market: 'India', documents: [
+    { label: 'Paid Plans', href: '/brochures/GXF_Paid_Plans_India.pdf', filename: 'GXF_Paid_Plans_India.pdf' },
+    { label: 'Commission Guide', href: '/brochures/GXF_Commission_Guide_India.pdf', filename: 'GXF_Commission_Guide_India.pdf' },
+  ] },
+  { market: 'International', documents: [
+    { label: 'Paid Plans', href: '/brochures/GXF_Paid_Plans_International.pdf', filename: 'GXF_Paid_Plans_International.pdf' },
+    { label: 'Commission Guide', href: '/brochures/GXF_Commission_Guide_International.pdf', filename: 'GXF_Commission_Guide_International.pdf' },
+  ] },
+];
 
 export const footer = {
   brand: 'GROWTH X FACTOR',
@@ -166,7 +177,8 @@ export const assistant = {
     { triggers: ['service', 'offer', 'what can you do', 'help with'], answer: 'We work in three areas: business development & growth execution, business development & market expansion projects (including India market testing and on-ground execution), and customer acquisition & sales execution.' },
     { triggers: ['india', 'international', 'usa', 'united states', 'united kingdom', 'uk', 'abroad', 'which countries', 'which market'], answer: 'Our primary client markets include the United States and the United Kingdom. We also support India-focused projects such as market testing, on-ground execution and business expansion activities.' },
     { triggers: ['process', 'how do you work', 'how we work', 'steps', 'approach'], answer: 'We follow five steps: understanding requirements, planning, execution, monitoring & reporting, and improvement where required.' },
-    { triggers: ['price', 'pricing', 'cost', 'charge', 'package', 'budget', 'fee', 'quote'], answer: 'Pricing depends on the scope of the project. I can’t share commercial details, but our team will prepare a proposal after understanding your requirement — please use the contact form.' },
+    { triggers: ['price', 'pricing', 'cost', 'charge', 'package', 'budget', 'fee', 'quote'], answer: 'We offer paid plans and commission-based options for India and international clients. Download the relevant brochure from the footer or contact us for a tailored proposal.' },
+    { triggers: ['brochure', 'brochures', 'download', 'paid plan', 'commission', 'pricing guide'], answer: 'You can download separate paid plans and commission guides for India and international clients from the brochure section in the footer.' },
     { triggers: ['result', 'guarantee', 'outcome', 'roi', 'success'], answer: 'We cannot promise guaranteed business results. Our work is focused on structured execution and improvement based on progress and reporting.' },
     { triggers: ['start', 'contact', 'enquiry', 'inquiry', 'next step', 'talk'], answer: 'Share your requirement through the contact form with your company and project details. Our team reviews every enquiry and discusses the next steps.' },
     { triggers: ['who do you work with', 'clients', 'startup', 'sme', 'industry', 'industries'], answer: 'We work with startups, small and medium-sized businesses, established businesses, growing companies and businesses exploring expansion opportunities, across different industries.' },
