@@ -189,6 +189,16 @@
 .footer__descriptor { margin-top: 8px; font-size: var(--text-small); color: #ffffffb3; }
 .footer__promise { margin-top: 6px; max-width: 34ch; font-size: var(--text-small); color: #ffffff73; }
 .footer__brochure { margin-top: var(--space-3); color: var(--color-white); }
+.footer__brochures { margin-top: var(--space-3); scroll-margin-top: 96px; }
+.footer__brochures-heading { margin-bottom: 12px; color: var(--color-white); font-size: 13px; font-weight: var(--weight-semibold); }
+.footer__brochure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; max-width: 420px; }
+.footer__brochure-market { min-width: 0; }
+.footer__brochure-market p { margin-bottom: 6px; color: #ffffffa6; font-size: 12px; font-weight: var(--weight-semibold); }
+.footer__brochure-market ul { display: grid; gap: 6px; }
+.footer__brochure-market a { display: inline-flex; align-items: center; gap: 6px; color: var(--color-white); font-size: 13px; line-height: 1.4; }
+.footer__brochure-market a:hover { color: var(--color-brand); }
+.footer__brochure-market svg { flex: 0 0 auto; color: var(--color-brand); }
+@media (max-width: 360px) { .footer__brochure-grid { grid-template-columns: 1fr; } }
 .footer__heading { font-family: var(--font-heading); font-size: 12px; font-weight: var(--weight-medium); letter-spacing: .1em; text-transform: uppercase; color: #ffffff73; margin-bottom: var(--space-2); }
 .footer__links { display: grid; gap: 10px; }
 .footer__links a { font-size: var(--text-small); color: #ffffffb8; }
